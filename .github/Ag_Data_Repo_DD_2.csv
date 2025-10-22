@@ -1,0 +1,52 @@
+Sheet,Column heading,Description,Data Type,Accepted values,Required?,Accepts null value?
+Journals,No. articles 2016,Number of articles published in journal by USDA employees (2016),integer,na,y,n
+Journals,No. articles 2012,Number of articles published in journal by USDA employees (2012),integer,na,y,n
+Journals,Journal title,Full title of the journal,text,na,y,n
+Journals,Publisher,Publisher of the journal,text,na,y,n
+Journals,2015/2016 Impact Factor,2015/2016 Impact Factor per scijournal.com or journal page,decimal,na,n,y
+Journals,Author/Supp. Data Guidelines,Web address for the relevant author guidelines,hyperlink,na,n,y
+Journals,Supp. Data?,Whether the journal allows supporting supplemental data for publication with the paper,boolean,Y | N,n,y
+Journals,Supp. Data reviewed?,Are the supplemental data peer-reviewed before publication?,boolean,Y | N,n,y
+Journals,Open Data Policy,"States that the author’s data supporting the results, figures, assertions, conclusions etc. of the study should be deposited in an open repository, or failing that, together with the article as supplemental data. Indicated as mandatory (“Required”) or strongly recommended (“Encouraged”)",text,Required | Encouraged,n,y
+Journals,Data Papers?,"Whether the journal publishes data papers as a special article type, in which the data description, methods, analysis etc. forms the main purpose of the article",boolean,Y | N,n,y
+Journals,Recommended repositories,Web address for the listing of data repositories recommended by the journal publisher,hyperlink or text,na,n,y
+Journals,Notes,Additional information,text,na,n,y
+Repositories from journal recommendations,Data Repository,Hyperlinked data repository,hyperlink,na,y,n
+Repositories from journal recommendations,Journal(s),Journal that recommends the data repository,text,"multiple allowed, 1 per line",y,n
+Repositories from journal recommendations,Category(-ies),Data repository subject/discipline area as listed by the journal publisher,text,"multiple allowed, 1 per line",y,n
+General repository searches,Institution / Repository,Name of institution or repository,text,na,y,n
+General repository searches,URL,Hyperlink to repository/database,hyperlink,na,y,n
+General repository searches,Type,Type of repository/database; can enter more than one separated by /,text,non-federal | federal | university | state government | foreign government | undetermined,y,n
+General repository searches,Total datasets in repository as of 6/26/2017,Number of datasets stored in repository/database as searched on 6/26/2017,integer,na,y,n
+General repository searches,Resource type searched,Type of resource items searched - this is the facet filter used in each search to single out data from other types of materials in the collection,text,dataset | references | all (data) | series | samples | platforms | tests | components | data | structures | all | dataset,y,n
+General repository searches,agriculture,Number of datasets retrieved for search term agriculture,integer,na,y,n
+General repository searches,agriculture percent,Percent of total dataset collection for search term agriculture,decimal,na,y,n
+General repository searches,Agricultural Research Service,Number of datasets retrieved for search term Agricultural Research Service,integer,na,y,n
+General repository searches,Agricultural Research Service percent,Percent of total dataset collection for search term Agricultural Research Service,decimal,na,y,n
+General repository searches,natural resources conservation service,Number of datasets retrieved for search term natural resources conservation service,integer,na,y,n
+General repository searches,NRCS percent,Percent of total dataset collection for search term natural resources conservation service,decimal,na,y,n
+General repository searches,forestry,Number of datasets retrieved for search term forestry,integer,na,y,n
+General repository searches,forestry percent,Percent of total dataset collection for search term forestry,decimal,na,y,n
+General repository searches,aquaculture,Number of datasets retrieved for search term aquaculture,integer,na,y,n
+General repository searches,aquaculture percent,Percent of total dataset collection for search term aquaculture,decimal,na,y,n
+General repository searches,agronomy,Number of datasets retrieved for search term agronomy,integer,na,y,n
+General repository searches,agronomy percent,Percent of total dataset collection for search term agronomy,decimal,na,y,n
+General repository searches,soil science,Number of datasets retrieved for search term soil science,integer,na,y,n
+General repository searches,soil science percent,Percent of total dataset collection for search term soil science,decimal,na,y,n
+General repository searches,Notes,Description of repository/database coverage,text,na,n,y
+General repository searches,Siginifcant source of ag data,Notes whether ag content in repository/database is significant (over 100 returns OR at least 1% of the total collection) and warrants inclusion in study,boolean,Y | N,n,y
+General repository searches,Search term greater than 1 percent of collection,Whether search results for any of the terms is greater than 1% of total items in collection,boolean,Y | N,y,n
+General repository searches,Search term greater than 5 percent of collection,Whether search results for any of the terms is greater than 5% of total items in collection,boolean,Y | N,y,n
+General repository searches,Both 1 percent of collection AND over 100 returns,Whether search results for any of the terms is greater than 1% of the total items in the collection AND returns at least 100 results for any search term,boolean,Y | N,y,n
+General repository searches,Over 100 data search returns,Whether there were >100 search results for any of the terms,boolean,Y | N,y,n
+General repository searches,Over 500 data search returns,Whether there were >500 search results for any of the terms,boolean,Y | N,y,n
+General repository searches,Both 5 percent of collection AND over 500 returns,Whether search results for any of the terms is greater than 5% of the total items in the collection AND returns at least 500 results for any search term,boolean,Y | N,y,n
+Domain specific databases,Database or data repository name,Name of the database or repository,text,na,y,n
+Domain specific databases,URL,Hyperlink to repository/database,hyperlink,na,y,n
+Domain specific databases,Organization,Name of organization hosting the database / repository,text,na,y,n
+Domain specific databases,Type,Type of repository/database; can enter more than one separated by /,text,non-federal | federal | university | state government | foreign government | undetermined,y,n
+Domain specific databases,Notes,Additional information,text,na,n,y
+Domain specific databases,Open submission,Whether database / repository accepts submissions from anyone,boolean,Y | N | ?,y,n
+Domain specific databases,Submission notes,Additional information regarding submissions,text,na,n,y
+Domain specific databases,Conditions associated with submission,Any special requirements for submission,text,na,n,y
+Domain specific databases,Funding notes,Additional information regarding fuding of the database / repository,text,na,n,y
